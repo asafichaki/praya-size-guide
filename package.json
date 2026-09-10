@@ -1,0 +1,13 @@
+{
+  "name": "praya-size-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Source-referenced centimetre lookup for the Melissa Europe adult chart, published by PRAYA.",
+  "scripts": {
+    "test": "node --test sizing.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

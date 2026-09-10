@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the canonical guide and the manufacturer source when using these results."
+title: "PRAYA: source-referenced adult shoe-size lookup"
+authors:
+  - name: "PRAYA"
+version: 1.0.0
+date-released: 2026-09-10
+url: "https://www.praya.co.il/madad"
+repository-code: "https://github.com/asafichaki/praya-size-guide"

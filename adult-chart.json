@@ -1,0 +1,54 @@
+{
+  "publisher": "PRAYA",
+  "source": "https://eu.shopmelissa.com/en-mt/pages/size-guide",
+  "sourceChecked": "2026-09-09",
+  "version": "1.0.0",
+  "scope": "Melissa Europe Adult size chart. Not universal Brazilian sizing, not measured insole dimensions and not a fit guarantee.",
+  "rows": [
+    {
+      "footCm": 22,
+      "eu": "35–36",
+      "br": "33–34"
+    },
+    {
+      "footCm": 23,
+      "eu": "37",
+      "br": "35"
+    },
+    {
+      "footCm": 24,
+      "eu": "38",
+      "br": "36"
+    },
+    {
+      "footCm": 24.5,
+      "eu": "39",
+      "br": "37"
+    },
+    {
+      "footCm": 25.5,
+      "eu": "40",
+      "br": "38"
+    },
+    {
+      "footCm": 26.5,
+      "eu": "41–42",
+      "br": "39–40"
+    },
+    {
+      "footCm": 27,
+      "eu": "43",
+      "br": "41"
+    },
+    {
+      "footCm": 28,
+      "eu": "44",
+      "br": "42"
+    },
+    {
+      "footCm": 29,
+      "eu": "45–46",
+      "br": "43–44"
+    }
+  ]
+}
